@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elite Performance & Fitness | Futsal & Muscle Plan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- CONTENEDOR DE LA LLUVIAS DE BALONES -->
+  <div id="balls-container"></div>
+
+  <!-- HERO & CABECERA -->
+  <div class="hero-bg">
+    <header>
+      <h1>Rendimiento Elite Futsal</h1>
+      <p>Plan Integral Adaptado a La Paz - El Alto (73 kg / 1.69 m) | Enfoque Hombros, Bíceps & Rendimiento Físico</p>
+    </header>
+
+    <!-- INSPIRATION BANNER -->
+    <div class="legends-banner container">
+      <div class="legend-box">
+        <h4>DAVID GOGGINS</h4>
+        <p>"Mentalidad Inquebrantable"</p>
+      </div>
+      <div class="legend-box">
+        <h4>CRISTIANO RONALDO</h4>
+        <p>"Disciplina & Potencia"</p>
+      </div>
+      <div class="legend-box">
+        <h4>LEO MESSI</h4>
+        <p>"Agilidad & Cambio de Ritmo"</p>
+      </div>
+      <div class="legend-box">
+        <h4>JUDE BELLINGHAM</h4>
+        <p>"Resistencia Box-to-Box"</p>
+      </div>
+    </div>
+
+    <!-- NAVEGACIÓN -->
+    <div class="nav-tabs">
+      <button class="nav-btn active" onclick="showSection('entrenamiento', event)">💪 Rutina Lunes a Domingo</button>
+      <button class="nav-btn" onclick="showSection('dieta', event)">🍳 Dieta Paceña (Pollo/Huevo/Quinua)</button>
+      <button class="nav-btn" onclick="showSection('motivacion', event)">🔥 Muro de Leyendas (PRIME)</button>
+      <button class="nav-btn" onclick="showSection('consejos', event)">🧠 Guía & Consejos Pro</button>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- SECCIÓN 1: PLAN DE ENTRENAMIENTO -->
+    <section id="entrenamiento" class="section active">
+      <h2 class="section-title">Rutina Semanal Completa (Lunes a Domingo)</h2>
+      <p class="section-subtitle">Fuerza en casa (Hombros/Bíceps) + Sesiones de velocidad de futsal + HIITs de alta quema calórica.</p>
+
+      <div class="grid">
+        <!-- LUNES -->
+        <div class="card">
+          <h3>Lunes: Hipertrofia Hombros/Bíceps + HIIT Quemagrasa <span class="badge">Doble Bloque</span></h3>
+          <ul>
+            <li><strong>Bloque Fuerza Casa (40 min):</strong>
+              <br>• Flexiones en Pica (Pike Push-ups): 4 x 10-12
+              <br>• Press Militar con Mochila/Mancuernas: 4 x 12
+              <br>• Elevaciones Laterales: 4 x 15-20 (Lento al bajar)
+              <br>• Curl de Bíceps Concentrado: 4 x 12 por brazo
+              <br>• Curl Martillo: 4 x 12 (Pico de bíceps)
+            </li>
+            <li><strong>HIIT Finalizador (12 min):</strong>
+              <br>• 30 seg de Skipping Alto + 30 seg Burpees + 30 seg Mountain Climbers + 30 seg descanso. (Repetir 4 rondas).
+            </li>
+          </ul>
+        </div>
+
+        <!-- MARTES -->
+        <div class="card">
+          <h3>Martes: Velocidad Explosiva & Agilidad Futsal <span class="badge">Cancha / Sintética</span></h3>
+          <ul>
+            <li><strong>Calentamiento Dinámico (10 min):</strong> Trote suave + Movilidad articular + 3 arranques progresivos.</li>
+            <li><strong>Bloque Velocidad Pura (Messi/CR7 Style):</strong>
+              <br>• Sprints de Aceleración 10 metros: 6 reps (Descanso 45 seg entre reps).
+              <br>• Sprints Máximos 20 metros: 5 reps (Descanso 60 seg entre reps).
+            </li>
+            <li><strong>Drills de Agilidad & Cambio de Ritmo:</strong>
+              <br>• Zig-zag entre conos/marcas (5m): 5 series a máxima velocidad.
+              <br>• Arranque, freno y retroceso (10m - 5m - 10m): 4 series.
+            </li>
+            <li><strong>Core:</strong> Planchas abdominales 4x45 seg.</li>
+          </ul>
+        </div>
+
+        <!-- MIÉRCOLES -->
+        <div class="card">
+          <h3>Miércoles: Hombro, Bíceps + Torso & Resistencia <span class="badge">Especial Casa</span></h3>
+          <ul>
+            <li><strong>Bloque Fuerza Completo (45 min):</strong>
+              <br>• Elevaciones Frontales + Laterales (Superset): 3 x 12
+              <br>• Flexiones declinadas (Pies elevados): 4 x 12 (Pecho/Hombro)
+              <br>• Flexiones normales o Fondos en silla: 3 x 15
+              <br>• Curl Zottman (Bíceps + Antebrazo): 4 x 10
+              <br>• Curl Isométrico (Mantener a 90°): 3 series al fallo
+            </li>
+            <li><strong>HIIT Cardio Tabata (8 min):</strong>
+              <br>• 20 seg Jump Squats / 10 seg descanso x 8 rondas.
+            </li>
+          </ul>
+        </div>
+
+        <!-- JUEVES -->
+        <div class="card">
+          <h3>Jueves: HIIT Futsal & Resistencia Anaeróbica <span class="badge">Cardio Intenso</span></h3>
+          <ul>
+            <li><strong>HIIT "Simulador de Partido" (20 min):</strong>
+              <br>• 30 segundos Sprint Máximo
+              <br>• 30 segundos Trote Suave
+              <br>• Repetir durante 15 a 20 minutos sin detenerte.
+            </li>
+            <li><strong>Pliometría & Potencia de Pierna:</strong>
+              <br>• Saltos verticales buscando máxima altura: 4 x 8
+              <br>• Zancadas con salto (Jumping Lunges): 3 x 12
+            </li>
+            <li><strong>Abdomen:</strong> Crunches + Elevación de piernas 4x20.</li>
+          </ul>
+        </div>
+
+        <!-- VIERNES -->
+        <div class="card">
+          <h3>Viernes: Hombros & Bíceps "Volumen Máximo" <span class="badge">Bombeo Muscular</span></h3>
+          <ul>
+            <li><strong>Enfoque Estético Brazo/Hombro (Casa):</strong>
+              <br>• Press Militar sentado: 4 x 10 (Sube peso en la mochila)
+              <br>• Elevaciones Laterales (Drop-set: haz 12 pesadas e inmediatamente 10 ligeras): 3 series
+              <br>• Curl de Bíceps en barra o mochila: 4 x 10
+              <br>• Curl Martillo en mesa/mancuerna: 4 x 12
+              <br>• Curl 21 (7 abajo-medio, 7 medio-arriba, 7 completos): 3 series
+            </li>
+            <li><strong>HIIT Cierre Quema-Calorías (10 min):</strong>
+              <br>• 100 Jumps Jacks + 50 Mountain Climbers en el menor tiempo posible.
+            </li>
+          </ul>
+        </div>
+
+        <!-- SÁBADO -->
+        <div class="card">
+          <h3>Sábado: Partido Futsal / Rendimiento Técnico <span class="badge">Día de Juego</span></h3>
+          <ul>
+            <li><strong>Partido de Futsal o Práctica con Balón:</strong>
+              <br>• Aplica la agilidad, potencia de arranque y resistencia adquirida en la semana.
+            </li>
+            <li><strong>Post-Partido:</strong> 10 minutos de estiramientos estáticos obligatorios.</li>
+          </ul>
+        </div>
+
+        <!-- DOMINGO -->
+        <div class="card">
+          <h3>Domingo: Descanso Activo & Recuperación <span class="badge">Goggins Rest</span></h3>
+          <ul>
+            <li><strong>Recuperación Fisiológica:</strong>
+              <br>• Caminata ligera de 20 a 30 minutos al aire libre.
+              <br>• Estiramientos profundos y movilidad de hombros.
+              <br>• Descanso mental para iniciar el lunes con 100% de energía.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: PLAN DE ALIMENTACIÓN PACEÑA -->
+    <section id="dieta" class="section">
+      <h2 class="section-title">Dieta Semanal Paceña (Pollo, Huevos, Quinua, Chuño)</h2>
+      <p class="section-subtitle">Alimentos fáciles de conseguir en La Paz / El Alto | Meta: Perder grasa y subir músculo (~140g Proteína base).</p>
+
+      <div class="grid">
+        <!-- LUNES -->
+        <div class="meal-card">
+          <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80" alt="Huevos revueltos" class="meal-img">
+          <div class="meal-content">
+            <div class="meal-day">Lunes</div>
+            <div class="meal-item"><strong>Desayuno:</strong> 3 huevos revueltos con orégano + 1 marraqueta o tostada + café/sultana caliente.</div>
+            <div class="meal-item"><strong>Almuerzo:</strong> 220g pechuga de pollo a la plancha + 1 taza de quinua graneada + ensalada de tomate y lechuga.</div>
+            <div class="meal-item"><strong>Merienda:</strong> 3 huevos duros con sal y un toque de llajwa casera.</div>
+            <div class="meal-item"><strong>Cena:</strong> 180g pechuga de pollo desmenuzada con verduras salteadas.</div>
+          </div>
+        </div>
+
+        <!-- MARTES -->
+        <div class="meal-card">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80" alt="Pollo a la plancha" class="meal-img">
+          <div class="meal-content">
+            <div class="meal-day">Martes</div>
+            <div class="meal-item"><strong>Desayuno:</strong> Tortilla de 3 huevos con acelga/espinaca + api caliente sin azúcar o té.</div>
+            <div class="meal-item"><strong>Almuerzo:</strong> 220g pollo al horno/sartén + 2 papas hervidas + ensalada de zanahoria rallada.</div>
+            <div class="meal-item"><strong>Merienda:</strong> 2 huevos duros + 1 plátano de freír al horno o 1 manzana.</div>
+            <div class="meal-item"><strong>Cena:</strong> 3 huevos pasados por agua + 1 taza de caldo de pollo ligero con vegetales.</div>
+          </div>
+        </div>
+
+        <!-- MIÉRCOLES -->
+        <div class="meal-card">
+          <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80" alt="Huevos con queso" class="meal-img">
+          <div class="meal-content">
+            <div class="meal-day">Miércoles</div>
+            <div class="meal-item"><strong>Desayuno:</strong> 3 huevos estrellados + 1 trozo pequeño de queso criollo.</div>
+            <div class="meal-item"><strong>Almuerzo:</strong> Pollo saltado estilo casero (220g pollo) con cebolla, tomate y arroz/fideo.</div>
+            <div class="meal-item"><strong>Merienda:</strong> 2 huevos duros + 1 puñado de maní tostado sin sal.</div>
+            <div class="meal-item"><strong>Cena:</strong> Sopa casera de pollo (150g) cargada con quinua, verduras y 1 huevo picado.</div>
+          </div>
+        </div>
+
+        <!-- JUEVES -->
+        <div class="meal-card">
+          <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=600&q=80" alt="Pollo con chuño" class="meal-img">
+          <div class="meal-content">
+            <div class="meal-day">Jueves</div>
+            <div class="meal-item"><strong>Desayuno:</strong> 3 huevos revueltos + 1 marraqueta + infusión de manzanilla/muña.</div>
+            <div class="meal-item"><strong>Almuerzo:</strong> 220g pechuga de pollo al jugo + 1 porción pequeña de chuño phuti con huevo + ensalada.</div>
+            <div class="meal-item"><strong>Merienda:</strong> Omelette sencillo de 2 huevos con orégano.</div>
+            <div class="meal-item"><strong>Cena:</strong> Ensalada abundante de tomate, pepino y 180g de pechuga de pollo.</div>
+          </div>
+        </div>
+
+        <!-- VIERNES -->
+        <div class="meal-card">
+          <img src="https://images.unsplash.com/photo-1518492104633-130d0cc84637?auto=format&fit=crop&w=600&q=80" alt="Quinua con huevo" class="meal-img">
+          <div class="meal-content">
+            <div class="meal-day">Viernes</div>
+            <div class="meal-item"><strong>Desayuno:</strong> 3 huevos cocidos + 1 taza de quinua con manzana o avena caliente.</div>
+            <div class="meal-item"><strong>Almuerzo:</strong> Arroz con pollo casero (220g de pollo) con arvejas, zanahoria y llajwa.</div>
+            <div class="meal-item"><strong>Merienda:</strong> 2 huevos duros + 1 mandarina o naranja.</div>
+            <div class="meal-item"><strong>Cena:</strong> 2 hamburguesas caseras de pollo molido (180g) a la plancha con ensalada.</div>
+          </div>
+        </div>
+
+        <!-- SÁBADO -->
+        <div class="meal-card">
+          <img src="https://images.unsplash.com/photo-1588168333986-5078d3ae3976?auto=format&fit=crop&w=600&q=80" alt="Comida pre-partido" class="meal-img">
+          <div class="meal-content">
+            <div class="meal-day">Sábado</div>
+            <div class="meal-item"><strong>Desayuno:</strong> 3 huevos revueltos + 1 marraqueta + 1 plátano.</div>
+            <div class="meal-item"><strong>Almuerzo:</strong> 200g pechuga de pollo con buena porción de fideo o arroz + papa hervida.</div>
+            <div class="meal-item"><strong>Merienda:</strong> 3 huevos duros post-partido.</div>
+            <div class="meal-item"><strong>Cena:</strong> Trancapecho casero fit: 150g de pollo a la plancha, 1 huevo frito con poco aceite y ensalada.</div>
+          </div>
+        </div>
+
+        <!-- DOMINGO -->
+        <div class="meal-card">
+          <img src="https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=600&q=80" alt="Desayuno domingo" class="meal-img">
+          <div class="meal-content">
+            <div class="meal-day">Domingo</div>
+            <div class="meal-item"><strong>Desayuno:</strong> Omelette de 3 huevos con cebolla y tomate + sultana caliente.</div>
+            <div class="meal-item"><strong>Almuerzo:</strong> Pollo al horno casero (220g) con yuca hervida o camote + ensalada.</div>
+            <div class="meal-item"><strong>Merienda:</strong> 2 huevos duros o 1 vaso de batido de plátano.</div>
+            <div class="meal-item"><strong>Cena:</strong> Caldo de verduras ligero con 3 huevos pasados.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: GALERÍA DE MOTIVACIÓN ULTRA DINÁMICA (EN SU PRIME) -->
+    <section id="motivacion" class="section">
+      <h2 class="section-title">Muro de Leyendas: En su PRIME Absoluto</h2>
+      <p class="section-subtitle">Lee sus frases cuando sientas dolor o pereza. Ellos no nacieron siendo los mejores, se construyeron cada día.</p>
+
+      <div class="grid">
+        <!-- CRISTIANO RONALDO PRIME -->
+        <div class="motivation-card cr7-card">
+          <div class="motivation-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=800&q=80" alt="Cristiano Ronaldo Prime" class="motivation-img">
+            <div class="prime-badge">⚡ PRIME CR7 ERA</div>
+            <div class="motivation-overlay">
+              <span class="legend-tag">CRISTIANO RONALDO</span>
+            </div>
+          </div>
+          <div class="motivation-content">
+            <blockquote class="quote">"Tu amor me hace fuerte, tu odio me hace imparable. No entreno para ser uno más, entreno para ser el MEJOR."</blockquote>
+            <blockquote class="quote">"Si tú piensas que ya eres perfecto, nunca lo serás. Trabajo duro cada día como si no hubiera ganado nada."</blockquote>
+            <div class="fire-mantra">🔥 RITMO CR7: Disciplina > Excusas</div>
+          </div>
+        </div>
+
+        <!-- LEO MESSI PRIME -->
+        <div class="motivation-card messi-card">
+          <div class="motivation-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=80" alt="Leo Messi Prime" class="motivation-img">
+            <div class="prime-badge">👑 PRIME MESSI ERA</div>
+            <div class="motivation-overlay">
+              <span class="legend-tag">LEO MESSI</span>
+            </div>
+          </div>
+          <div class="motivation-content">
+            <blockquote class="quote">"Hay que luchar por tu sueño. Tienes que sacrificarte y trabajar duro para conseguirlo."</blockquote>
+            <blockquote class="quote">"Cuando el partido se pone difícil, es cuando más pido el balón. En la cancha hablo con mis pies."</blockquote>
+            <div class="fire-mantra">⚡ RITMO MESSI: Agilidad & Explosividad pura</div>
+          </div>
+        </div>
+
+        <!-- DAVID GOGGINS PRIME -->
+        <div class="motivation-card goggins-card">
+          <div class="motivation-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80" alt="David Goggins Ultramaraton" class="motivation-img">
+            <div class="prime-badge">💀 GOGGINS MENTALITY</div>
+            <div class="motivation-overlay">
+              <span class="legend-tag">DAVID GOGGINS</span>
+            </div>
+          </div>
+          <div class="motivation-content">
+            <blockquote class="quote">"Nadie vendrá a salvarte. Nadie vendrá a hacer tus flexiones ni tus sprints. Levántate y ataca el día."</blockquote>
+            <blockquote class="quote">"Donde termina tu comodidad, ahí es exactamente donde empieza tu verdadero crecimiento."</blockquote>
+            <div class="fire-mantra">🛡️ MENTALIDAD: Mente sobre cuerpo</div>
+          </div>
+        </div>
+
+        <!-- JUDE BELLINGHAM PRIME -->
+        <div class="motivation-card bellingham-card">
+          <div class="motivation-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=800&q=80" alt="Jude Bellingham Celebration" class="motivation-img">
+            <div class="prime-badge">🌟 BELLINGHAM ERA</div>
+            <div class="motivation-overlay">
+              <span class="legend-tag">JUDE BELLINGHAM</span>
+            </div>
+          </div>
+          <div class="motivation-content">
+            <blockquote class="quote">"Entra al campo sintiendo que el escenario te pertenece. No le temas a nadie, respeta el juego trabajando al máximo."</blockquote>
+            <blockquote class="quote">"Corre hasta el minuto 90+. Los partidos importantes se ganan con el último aliento."</blockquote>
+            <div class="fire-mantra">🚀 MODO JUDE: Dominio Box-to-Box</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: CONSEJOS Y GUÍA COMPLETA -->
+    <section id="consejos" class="section">
+      <h2 class="section-title">Guía Completa & Recomendaciones Adaptadas</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>1. Cómo Perder Grasa en La Paz / El Alto</h3>
+          <ul>
+            <li><strong>Aprovecha los Carbohidratos Complejos Locales:</strong> La quinua, el chuño, la papa imilla y el camote brindan energía duradera sin disparar la grasa corporal.</li>
+            <li><strong>Manten la Proteína Alta:</strong> El pollo y los huevos son las fuentes proteicas más económicas en La Paz. Consumirás entre 130g y 150g diarios.</li>
+            <li><strong>Control de Grasas:</strong> La llajwa no suma calorías casi, pero reduce el aceite en las frituras. Prepara pollo al horno o a la plancha.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>2. Hipertrofia en Casa (Hombros & Bíceps)</h3>
+          <ul>
+            <li><strong>Sobrecarga Progresiva Casera:</strong> Llena tu mochila con libros o botellas de agua para ir aumentando peso semanalmente.</li>
+            <li><strong>Control en la Bajada:</strong> Tómate 3 segundos al bajar el peso. Eso estirará las fibras musculares haciendo crecer tus bíceps y hombros.</li>
+            <li><strong>Constancia:</strong> Entrena los brazos con intensidad 3 días a la semana.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>3. Rendimiento Futsal en Altura & Mentalidad</h3>
+          <ul>
+            <li><strong>Ventaja de la Altura:</strong> Entrenar tus HIITs a más de 3,600 metros de altura duplicará tu resistencia cuando juegues cualquier partido.</li>
+            <li><strong>Hidratación:</strong> Bebe de 3 a 3.5 Litros de agua diarios. El aire seco de la altura te exige hidratación constante.</li>
+            <li><strong>No Te Rindas Jamás:</strong> Recuerda el muro de leyendas cada vez que sientas cansancio.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- SCRIPT NAVEGACIÓN Y LLUVIAS DE BALONES -->
+  <script>
+    function showSection(sectionId, evt) {
+      document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+      document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+
+      document.getElementById(sectionId).classList.add('active');
+      if (evt) {
+        evt.target.classList.add('active');
+      }
+    }
+
+    // GENERADOR DE LLUVIAS DE BALONES PEQUEÑOS
+    function createSoccerBallRain() {
+      const container = document.getElementById('balls-container');
+      const ballCount = 20; // Cantidad de balones al mismo tiempo
+
+      for (let i = 0; i < ballCount; i++) {
+        const ball = document.createElement('div');
+        ball.classList.add('falling-ball');
+        ball.innerHTML = '⚽'; // Emoji de balón de fútbol
+        
+        // Posición horizontal aleatoria (0% a 100%)
+        ball.style.left = Math.random() * 100 + 'vw';
+        
+        // Tamaño pequeño aleatorio (entre 14px y 22px)
+        const size = Math.random() * 8 + 14; 
+        ball.style.fontSize = size + 'px';
+        
+        // Duración de la caída aleatoria (entre 4s y 9s)
+        const duration = Math.random() * 5 + 4;
+        ball.style.animationDuration = duration + 's';
+        
+        // Retraso inicial aleatorio para que no caigan todos al mismo tiempo
+        ball.style.animationDelay = Math.random() * 5 + 's';
+        
+        // Opacidad sutil para no molestar la vista (entre 0.3 y 0.75)
+        ball.style.opacity = Math.random() * 0.45 + 0.3;
+
+        container.appendChild(ball);
+      }
+    }
+
+    // Iniciar lluvia al cargar la página
+    window.addEventListener('DOMContentLoaded', createSoccerBallRain);
+  </script>
+</body>
+</html>

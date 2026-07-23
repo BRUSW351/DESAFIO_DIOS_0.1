@@ -1,0 +1,50 @@
+# ⚽ Elite Performance & Fitness | Futsal & Muscle Plan
+
+Plataforma web interactiva desarrollada para la preparación física, hipertrofia muscular y rendimiento nutricional en fútbol de salón (Futsal). El plan está personalizado para un perfil físico de **73 kg / 1.69 m** y optimizado para las condiciones geográficas y de mercado local de **La Paz y El Alto, Bolivia**.
+
+---
+
+## 🌳 Estructura General del Proyecto (Árbol)
+
+```text
+ELITE-PERFORMANCE-FUTSAL/
+│
+├── 📄 index.html                      # Estructura principal y contenido de la web
+├── 🎨 styles.css                      # Estilos, efectos neón (glow) y responsive design
+├── 📄 README.md                       # Documentación del proyecto
+│
+└── 🌐 Estructura de Secciones (Interfaz de Usuario)
+    │
+    ├── ⚽ [Efectos Especiales de Fondo]
+    │   └── 🌧️ Lluvia interactiva de balones de fútbol (JS + CSS Animation)
+    │
+    ├── 🏷️ [Hero & Cabecera Principal]
+    │   ├── Titular y perfil físico (73 kg / 1.69 m)
+    │   ├── Banner rápido con mantras de leyendas
+    │   └── Pestañas de navegación interactiva
+    │
+    ├── 📂 SECCIÓN 1: 💪 Rutina Lunes a Domingo
+    │   ├── Lunes: Hipertrofia Hombros/Bíceps + HIIT Quemagrasa
+    │   ├── Martes: Velocidad Explosiva & Agilidad Futsal (Cancha)
+    │   ├── Miércoles: Hombro, Bíceps + Torso & Resistencia
+    │   ├── Jueves: HIIT Futsal & Resistencia Anaeróbica
+    │   ├── Viernes: Hombros & Bíceps "Volumen Máximo"
+    │   ├── Sábado: Partido Futsal / Rendimiento Técnico
+    │   └── Domingo: Descanso Activo & Recuperación (Goggins Rest)
+    │
+    ├── 📂 SECCIÓN 2: 🍳 Dieta Semanal Paceña
+    │   ├── Lunes a Domingo: Plan de 4 comidas diarias
+    │   ├── Fuentes Proteicas: Pollo, huevos, queso criollo (~140g/día)
+    │   ├── Carbohidratos Andinos: Quinua, papa imilla, chuño phuti, camote, marraqueta
+    │   └── Adaptación: Ingredientes accesibles en mercados de La Paz / El Alto
+    │
+    ├── 📂 SECCIÓN 3: 🔥 Muro de Leyendas (PRIME ERA)
+    │   ├── ⚡ Cristiano Ronaldo (Prime Era) - Disciplina & Trabajo Duro
+    │   ├── 👑 Leo Messi (Prime Era) - Agilidad, Magia & Sacrificio
+    │   ├── 💀 David Goggins (Mentalidad) - Mente sobre Cuerpo
+    │   └── 🌟 Jude Bellingham (Prime Era) - Actitud & Dominio Box-to-Box
+    │
+    └── 📂 SECCIÓN 4: 🧠 Guía & Consejos Pro
+        ├── Pérdida de Grasa sin perder músculo en la altura
+        ├── Hipertrofia casera (Mochila con peso y tensión mecánica)
+        └── Rendimiento en altura (3,600m - 4,000m s.n.m.) e hidratación

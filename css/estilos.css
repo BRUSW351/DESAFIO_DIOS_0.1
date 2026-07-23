@@ -1,0 +1,399 @@
+/* ==========================================
+   VARIABLES Y ESTILOS GENERALES
+   ========================================== */
+:root {
+  --primary: #ff4500;
+  --secondary: #00d2ff;
+  --gold: #ffd700;
+  --bg-dark: #0a0a0c;
+  --card-bg: rgba(22, 22, 29, 0.85);
+  --text-light: #f1f1f1;
+  --text-muted: #a0a0a0;
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  line-height: 1.6;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* ==========================================
+   ANIMACIÓN Y ESTILOS LLUVIAS DE BALONES
+   ========================================== */
+#balls-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none; /* Permite hacer clic en la pantalla sin interrupción */
+  z-index: 9999;
+  overflow: hidden;
+}
+
+.falling-ball {
+  position: absolute;
+  top: -40px;
+  user-select: none;
+  animation: fallAnimation linear infinite;
+  filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.3));
+}
+
+@keyframes fallAnimation {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(105vh) rotate(360deg);
+  }
+}
+
+/* HERO & BACKGROUNDS */
+.hero-bg {
+  position: relative;
+  background: linear-gradient(180deg, rgba(10,10,12,0.7) 0%, rgba(10,10,12,0.95) 100%),
+              url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  padding: 80px 20px 40px;
+  text-align: center;
+  border-bottom: 3px solid var(--primary);
+}
+
+/* HEADER & NAV */
+header h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: linear-gradient(45deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto 25px;
+}
+
+.nav-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.nav-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border);
+  color: var(--text-light);
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.nav-btn:hover, .nav-btn.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  box-shadow: 0 0 15px rgba(255, 69, 0, 0.5);
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.section {
+  display: none;
+  animation: fadeIn 0.5s ease-in-out forwards;
+}
+
+.section.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* TITULOS DE SECCIÓN */
+.section-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  border-left: 5px solid var(--primary);
+  padding-left: 15px;
+  color: #fff;
+}
+
+.section-subtitle {
+  margin-bottom: 25px;
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+/* GRID & CARDS GENERALES */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--secondary);
+}
+
+.card h3 {
+  font-family: 'Oswald', sans-serif;
+  color: var(--secondary);
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge {
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.card ul {
+  list-style: none;
+}
+
+.card ul li {
+  margin-bottom: 15px;
+  padding-left: 20px;
+  position: relative;
+  font-size: 0.95rem;
+  color: #ddd;
+  line-height: 1.5;
+}
+
+.card ul li::before {
+  content: "➔";
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+}
+
+/* PLAN DE ALIMENTACIÓN */
+.meal-card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+
+.meal-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.meal-content {
+  padding: 20px;
+}
+
+.meal-day {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.5rem;
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.meal-item {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.meal-item strong {
+  color: var(--secondary);
+}
+
+/* BANNER SUPERIOR */
+.legends-banner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.legend-box {
+  background: linear-gradient(135deg, rgba(255,69,0,0.1), rgba(0,210,255,0.1));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+}
+
+.legend-box h4 {
+  font-family: 'Oswald', sans-serif;
+  color: #fff;
+  font-size: 1.2rem;
+}
+
+.legend-box p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* MURO DE MOTIVACIÓN DINÁMICO Y PRIME ERA */
+.motivation-card {
+  position: relative;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.motivation-card:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+.cr7-card:hover {
+  border-color: #ff0055;
+  box-shadow: 0 10px 30px rgba(255, 0, 85, 0.4);
+}
+
+.messi-card:hover {
+  border-color: var(--secondary);
+  box-shadow: 0 10px 30px rgba(0, 210, 255, 0.4);
+}
+
+.goggins-card:hover {
+  border-color: var(--primary);
+  box-shadow: 0 10px 30px rgba(255, 69, 0, 0.5);
+}
+
+.bellingham-card:hover {
+  border-color: var(--gold);
+  box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+}
+
+.motivation-img-wrapper {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+}
+
+.motivation-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.85);
+  transition: transform 0.6s ease;
+}
+
+.motivation-card:hover .motivation-img {
+  transform: scale(1.1);
+  filter: brightness(1);
+}
+
+.prime-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  backdrop-filter: blur(5px);
+}
+
+.motivation-overlay {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+}
+
+.legend-tag {
+  font-family: 'Oswald', sans-serif;
+  background: linear-gradient(45deg, var(--primary), #111);
+  color: #fff;
+  font-size: 1.1rem;
+  padding: 6px 14px;
+  border-radius: 8px;
+  letter-spacing: 1.5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+.motivation-content {
+  padding: 22px;
+}
+
+.quote {
+  font-style: italic;
+  font-size: 0.95rem;
+  color: #eee;
+  border-left: 3px solid var(--secondary);
+  padding-left: 12px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.fire-mantra {
+  margin-top: 15px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 0.85rem;
+  color: var(--gold);
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  header h1 { font-size: 2rem; }
+  .nav-btn { width: 100%; text-align: center; }
+  .section-title { font-size: 1.6rem; }
+  .motivation-img-wrapper { height: 200px; }
+}
